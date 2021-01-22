@@ -31,4 +31,4 @@ Replace `{password}` with your actual password and `{private IP address}` with t
 1. From terminal, run `chmod 600 ~/.my.cnf` to secure your file. 
 1. From terminal, run `mysql` to bring up the mysql client. If you're able to connect to your instance, your environment is set up properly. 
 
-1. Once you have tested connectivity, stop your MySQL instance and Jupyter instance. If you forget to stop those resources, you will quickly run out of GCP credits! You'll need to get in the habit of stopping your resources when you are not using them and then restarting them when you are ready to use them. 
+1. Once you have tested connectivity, stop your MySQL instance and Jupyter instance. If you forget to stop those resources, you will quickly run out of GCP credits! You'll need to get in the habit of stopping your resources when you are not using them and then restarting them when you are ready to use them again. 
