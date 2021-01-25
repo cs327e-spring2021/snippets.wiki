@@ -3,7 +3,7 @@ Follow this guide to set up your Jupyter notebook environment for this class.
 1. Go to the [GCP console](https://console.cloud.google.com/). 
 1. From the nav menu, select **AI Platform** and click on **Notebooks**. 
 1. Click on the **+ New Instance** link to create a new instance. 
-1. Select **Python 2 and 3**. 
+1. Select **Python 3**. 
 1. On the new notebook screen, give your notebook instance a name (e.g. cs327e-notebooks). 
 1. For region, choose us-central1 (Iowa). 
 1. For zone, accept the default. 
