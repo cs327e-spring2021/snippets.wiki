@@ -4,7 +4,7 @@ Follow this guide to set up your MySQL and Jupyter environments for this class.
 1. From the nav menu, click on **APIs & Services** and select Library. 
 1. Type **Compute Engine API** in the search bar and click the Enable button to enable the API. 
 1. Type **Cloud SQL Admin API** in the search bar and click the Enable button to enable the API.
-1. From the nav menu, go to **IAM** and find your default Compute Engine service account. Click on the pencil icon next to it and add the Storage Admin role. Save the changes.  
+1. From the nav menu, go to **IAM** and find your default Compute Engine service account. Click on the pencil icon next to it and **add** the Storage Admin role. **Do not remove the Editor role**. Save the changes.  
 1. From the nav menu, click on **SQL** and then click on Create Instance. 
 1. From the create an instance screen, click on **Choose MySQL**. 
 1. Name your MySQL instance. For example, mysql. 
