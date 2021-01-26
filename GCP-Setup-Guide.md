@@ -23,9 +23,9 @@
 
 **THE UTEXAS.EDU ACCOUNT IS TO BE USED ONLY FOR RETRIEVING THE COUPON CODE, BUT THE ACTIVATION OF THE COUPON MUST BE DONE ON THE GMAIL ACCOUNT. IF THERE ARE ANY QUESTIONS REGARDING THIS, PLEASE POST A QUESTION ON PIAZZA OR HAVE A CONVERSATION WITH THE INSTRUCTORS.**
 
-Copy and paste your coupon code into the form and click **Accept and Continue**. This will activate the coupon and a billing account named **Elements of Databases Jan2021** will be created.
+Copy and paste your coupon code into the form and click **Accept and Continue**. This will activate the coupon and a billing account named **Billing Account for Education** will be created.
 
-11. Link your GCP Project to the **Elements of Databases** billing account: Click on **Billing** in the main menu. Click on **My projects**. Click on the three dots next to your newly created project. Click on **Change billing account** from the menu. In the dialog box, select **CS 327E - Elements of Databases Jan2021** from the dropdown and click on **SET ACCOUNT**.
+11. Link your GCP Project to the **Billing Account for Education** billing account: Click on **Billing** in the main menu. Click on **My projects**. Click on the three dots next to your newly created project. Click on **Change billing account** from the menu. In the dialog box, select **Billing Account for Education** from the dropdown and click on **SET ACCOUNT**.
 
 12. Next, click on the navigation menu on the top-left corner, select **IAM & admin**, and navigate to the **IAM** menu.
 13. Click on **Add** to add the instructor account as a co-owner of your GCP Project. This will give the instructors access to your GCP Project for grading and debugging purposes.
