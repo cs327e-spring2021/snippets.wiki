@@ -1,5 +1,6 @@
 Follow this guide to set up your Postgres environment for this class.
 
+1. Go to the [GCP console](https://console.cloud.google.com/). 
 1. From the nav menu, click on **SQL** and then click on Create Instance. 
 1. From the create an instance screen, click on **Choose PostgreSQL**. 
 1. Name your Postgres instance. For example, pg. 
@@ -21,8 +22,8 @@ Follow this guide to set up your Postgres environment for this class.
 `export PGUSER=postgres`<br>
 `export PGPASSWORD={password}`<br>
 
-15. Run `source .bash_profile` to set the environment variables or just open a new terminal window.
-16. Run `psql` to bring up the postgres client. If you get the following output, your Postgres setup is complete. 
+16. Run `source .bash_profile` to set the environment variables or just open a new terminal window.
+17. Run `psql` to bring up the postgres client. If you get the following output, your Postgres setup is complete. 
 
 `(base) jupyter@python-notebook:~$ psql`<br>
 `psql (9.6.17, server 9.6.18)`<br>
@@ -30,3 +31,5 @@ Follow this guide to set up your Postgres environment for this class.
 `Type "help" for help.`<br>
 
 `postgres=> `<br>
+
+18. Once you have tested connectivity, stop your Postgres instance and Jupyter instance. If you forget to stop those resources, you will quickly run out of GCP credits! 
