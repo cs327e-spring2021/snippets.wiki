@@ -47,8 +47,9 @@ Expected output: <br>
 4. `gcloud spanner databases execute-sql test-database --instance span-instance --sql "select * from T1"`
 
 Expected output: <br>
-`Key  Value` <br>
-`1    TestValue1` <br>
+| Key  | Value      |
+| :--- | ---------- |
+| 1    | TestValue1 |
 
 ### Install Go (needed to run Spanner-cli): _(skip this section after initial setup)_
 1. `curl -O https://storage.googleapis.com/golang/go1.15.2.linux-amd64.tar.gz` 
