@@ -27,8 +27,9 @@ Expected output:<br>
 9. `gcloud spanner instance-configs list`
 
 Expected output: <br>
-`NAME             DISPLAY_NAME`<br>
-`emulator-config  Emulator Instance Config`
+| NAME            | DISPLAY_NAME             |
+| :-------------- | ------------------------ |
+| emulator-config | Emulator Instance Config |
 
 ### Create Spanner instance and database:
 1. `gcloud spanner instances create span-instance --config=emulator-config --description="Spanner Test Instance" --nodes=1`
