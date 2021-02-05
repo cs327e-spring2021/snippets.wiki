@@ -9,22 +9,22 @@ Note that we will be using the Spanner emulator so this is not a one-time set up
 
 Once you see `Cloud Spanner emulator running, REST server listening at localhost:9020, gRPC server listening at localhost:9010`, press Enter to return to the shell prompt. 
 
-3. `gcloud config configurations create emulator` _(skip this step after initial setup)_
+4. `gcloud config configurations create emulator` _(skip this step after initial setup)_
 
 Expected output:<br>
 `Created [emulator].`<br>
 `Activated [emulator].`<br>
 
-4. `gcloud config configurations activate emulator`
-5. `gcloud config set auth/disable_credentials true`
-6. `gcloud config set project {your_project_id}` 
+5. `gcloud config configurations activate emulator`
+6. `gcloud config set auth/disable_credentials true`
+7. `gcloud config set project {your_project_id}` 
 
 Expected output:<br>
 `Updated property [core/project].`<br>
 `WARNING: You do not appear to have access to project [{your_project_id}] or it does not exist.`<br>
 
-7. `gcloud config set api_endpoint_overrides/spanner http://localhost:9020/`
-8. `gcloud spanner instance-configs list`
+8. `gcloud config set api_endpoint_overrides/spanner http://localhost:9020/`
+9. `gcloud spanner instance-configs list`
 
 Expected output: <br>
 `NAME             DISPLAY_NAME`<br>
