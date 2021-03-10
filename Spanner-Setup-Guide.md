@@ -3,7 +3,7 @@ Follow this guide to set up your Spanner environment for this class.
 Note that we will be using the Spanner emulator so this is not a one-time set up. You'll need to redo some of the same steps each time you stop and restart the environment. The steps that are marked as _skipped_ only need to be run the first time. The steps that are not marked, need to be run each time you restart your jupyter instance. 
 
 ### Install and Configure the Spanner Emulator:
-1. Start up your Jupyter notebook instance. 
+1. Start up your Jupyter notebook instance and open a terminal window. Run the following commands in the terminal: 
 1. `sudo apt-get install google-cloud-sdk-spanner-emulator` _(skip this step after initial setup)_
 1. `gcloud beta emulators spanner start &`
 
