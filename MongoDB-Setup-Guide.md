@@ -19,11 +19,11 @@ Start using Mongo via the `mongo` shell:<br>
 11. `mongo`<br>
 
 Expected output:<br>
-`$ mongo`<br>
-`MongoDB shell version v4.4.1`<br>
+`(base) jupyter@notebook:~$ mongo`<br>
+`MongoDB shell version v4.4.4`<br>
 `connecting to: mongodb://127.0.0.1:27017/?compressors=disabled&gssapiServiceName=mongodb`<br>
-`Implicit session: session { "id" : UUID("6182d945-ee03-4da3-b329-e257b404a23a") }`<br>
-`MongoDB server version: 4.4.1`<br>
+`Implicit session: session { "id" : UUID("94177966-f212-4294-85ff-78079836ddb7") }`<br>
+`MongoDB server version: 4.4.4`<br>
 `Welcome to the MongoDB shell.`<br>
 `For interactive help, type "help".`<br>
 
@@ -31,7 +31,7 @@ Expected output:<br>
 
 Run the following commands in the mongo shell:<br>
 12. `db`<br>
-13. `use mycoll`<br>
-14. `db.mycoll.insertOne( { x: 1, y: 2, z: "hi" } )`<br>
+13. `use mydb`<br>
+14. `db.mycoll.insertOne({ x: 1, y: 2, z: "hi" })`<br>
 15. `show collections`<br>
 16. `db.mycoll.find()`<br>
