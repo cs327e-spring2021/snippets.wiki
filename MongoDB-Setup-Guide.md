@@ -1,8 +1,6 @@
 Follow this guide to set up your MongoDB environment for this class. 
 
 1. Start up your Jupyter notebook instance and open a terminal window. Run the following commands in the terminal:<br>
-
-Install MongoDB Community Edition:<br>
 2. `wget -qO - https://www.mongodb.org/static/pgp/server-4.4.asc | sudo apt-key add -`<br>
 3. `sudo apt-get install gnupg`<br>
 4. `wget -qO - https://www.mongodb.org/static/pgp/server-4.4.asc | sudo apt-key add -`<br>
