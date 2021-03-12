@@ -4,7 +4,7 @@ Follow this guide to set up your MongoDB environment for this class.
 2. `wget -qO - https://www.mongodb.org/static/pgp/server-4.4.asc | sudo apt-key add -`<br>
 3. `sudo apt-get install gnupg`<br>
 4. `wget -qO - https://www.mongodb.org/static/pgp/server-4.4.asc | sudo apt-key add -`<br>
-5. `echo "deb http://repo.mongodb.org/apt/debian stretch/mongodb-org/4.4 main" | sudo tee /etc/apt/sources.list.d/mongodb-org-4.4.list`<br>
+5. `echo "deb http://repo.mongodb.org/apt/debian buster/mongodb-org/4.4 main" | sudo tee /etc/apt/sources.list.d/mongodb-org-4.4.list`<br>
 6. `sudo apt-get update`<br>
 7. `sudo apt-get install -y mongodb-org`<br>
 
