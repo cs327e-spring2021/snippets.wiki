@@ -29,6 +29,7 @@ Expected output: <br>
 `...`<br>
 `2020-10-13 01:35:25.300+0000 INFO  Started.` <br>
 
+**Before running steps 5 and 6, open up a new terminal in your notebook. Then, run the following commands in the new terminal without closing the first one off.**
 
 5. Set DB Password:
 `/home/jupyter/neo4j-community-4.1.3/bin/neo4j-admin set-initial-password neo4j` <br>
@@ -43,6 +44,8 @@ Expected output:<br>
 `Note that Cypher queries must end with a semicolon.`<br>
 
 If your connection failed, troubleshoot and resolve before continuing. <br>
+
+_After you set a new password, make sure you change the content following "-p" to your password in step 6 for future connections._
 
 _The following section is **optional**. If you want to be able to visually explore your Neo4j database using a GUI, follow the next few steps. They will need to be run on your laptop or desktop computer. Note: these steps have been tested on OSX, but not Windows. Warning: If you are a Windows user, you may run into some issues._ 
 
