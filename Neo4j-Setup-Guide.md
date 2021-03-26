@@ -37,12 +37,16 @@ Expected output: <br>
 `2021-03-26 15:07:26.927+0000 INFO  Remote interface available at http://localhost:7474/`<br>
 `2021-03-26 15:07:26.928+0000 INFO  Started.`<br>
 
-**Before running steps 5 and 6, open up a new terminal in your notebook. Then, run the following commands in the new terminal without closing the first one off.**
+5. Add neo4j to your path by adding this line to your .bash_profile: <br>
 
-5. Set DB Password: <br>
+`export /home/jupyter/neo4j-community-4.1.3/bin`<br>
+
+**Before running steps 6 and 7, open up a new terminal in your notebook. Then, run the following commands in the new terminal without closing the first one off.**
+
+6. Set DB Password: <br>
 `/home/jupyter/neo4j-community-4.1.3/bin/neo4j-admin set-initial-password neo4j` <br>
 
-6. Test Database Connection: <br>
+7. Test Database Connection: <br>
 `/home/jupyter/neo4j-community-4.1.3/bin/cypher-shell -u neo4j -p neo4j` <br>
 
 When prompted to change your password, enter a new password. Make sure you remember it. <br> 
@@ -63,7 +67,7 @@ _After you set a new password, make sure you change the content following "-p" t
 
 _The following section is **optional**. If you want to be able to visually explore your Neo4j database using a GUI, follow the next few steps. They will need to be run on your laptop or desktop computer. Note: these steps have been tested on OSX, but not Windows. Warning: If you are a Windows user, you may run into some issues._ 
 
-7. Set up SSH tunnel for accessing Neo4j Browser:
+8. Set up SSH tunnel for accessing Neo4j Browser:
 - Install the Cloud SDK for your OS. Use the interactive installer from [here](https://cloud.google.com/sdk/docs/downloads-interactive).<br>
 - Open a terminal (OSX) or command-line window (Windows) and run `gcloud init`. Go through the prompts by entering your project_id and authenticating with your gmail account. <br>
 - Set these 3 environment variables:<br>
