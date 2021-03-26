@@ -19,8 +19,14 @@ Expected output: <br>
 `gsutil cp gs://cs327e-open-access/neo4j-community-4.1.3-unix.tar.gz .`<br>
 `tar -xvf neo4j-community-4.1.3-unix.tar.gz`<br>
 
-4. Start Neo4j:<br>
-`/home/jupyter/neo4j-community-4.1.3/bin/neo4j console`<br>
+4. Add neo4j to your PATH by adding this line to your .bash_profile: <br>
+
+`export PATH=$PATH:/home/jupyter/neo4j-community-4.1.3/bin`<br>
+
+5. Run `source .bash_profile` to reload your PATH. <br>
+
+6. Start Neo4j:<br>
+`neo4j console`<br>
 
 Expected output: <br>
 `Starting Neo4j.`<br>
@@ -37,16 +43,12 @@ Expected output: <br>
 `2021-03-26 15:07:26.927+0000 INFO  Remote interface available at http://localhost:7474/`<br>
 `2021-03-26 15:07:26.928+0000 INFO  Started.`<br>
 
-5. Add neo4j to your path by adding this line to your .bash_profile: <br>
-
-`export /home/jupyter/neo4j-community-4.1.3/bin`<br>
-
 **Before running steps 6 and 7, open up a new terminal in your notebook. Then, run the following commands in the new terminal without closing the first one off.**
 
-6. Set DB Password: <br>
+7. Set DB Password: <br>
 `neo4j-admin set-initial-password neo4j` <br>
 
-7. Test Database Connection: <br>
+8. Test Database Connection: <br>
 `cypher-shell -u neo4j -p neo4j` <br>
 
 When prompted to change your password, enter a new password. Make sure you remember it. <br> 
