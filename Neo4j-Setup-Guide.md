@@ -44,10 +44,10 @@ Expected output: <br>
 **Before running steps 6 and 7, open up a new terminal in your notebook. Then, run the following commands in the new terminal without closing the first one off.**
 
 6. Set DB Password: <br>
-`/home/jupyter/neo4j-community-4.1.3/bin/neo4j-admin set-initial-password neo4j` <br>
+`neo4j-admin set-initial-password neo4j` <br>
 
 7. Test Database Connection: <br>
-`/home/jupyter/neo4j-community-4.1.3/bin/cypher-shell -u neo4j -p neo4j` <br>
+`cypher-shell -u neo4j -p neo4j` <br>
 
 When prompted to change your password, enter a new password. Make sure you remember it. <br> 
 
