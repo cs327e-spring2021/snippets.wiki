@@ -80,6 +80,35 @@ Note: The `export` command won't work on Windows. On Windows, you'll need to use
 - Set up SSH tunnel: <br>
 `gcloud compute ssh --project $PROJECT_ID --zone $ZONE $INSTANCE_NAME -- -L 7474:localhost:7474 -L 7687:localhost:7687 ` <br>
 
+Expected output:<br>
+`(venv) $ gcloud compute ssh --project $PROJECT_ID --zone $ZONE $INSTANCE_NAME -- -L 7474:localhost:7474 -L 7687:localhost:7687 ` <br>
+`Updating project ssh metadata...⠶Updated [https://www.googleapis.com/compute/v1/projects/cs327e-sp2021].  ` <br>            
+`Updating project ssh metadata...done. ` <br>                                                                                
+`Waiting for SSH key to propagate. ` <br>
+`Warning: Permanently added 'compute.314732067029641664' (ECDSA) to the list of known hosts. ` <br>
+`====================================== ` <br>
+`Welcome to the Google Deep Learning VM ` <br>
+`====================================== ` <br>
+
+`Version: common-cpu.mnightly-2021-01-20-debian-10-test ` <br>
+`Based on: Debian GNU/Linux 10 (buster) (GNU/Linux 4.19.0-13-cloud-amd64 x86_64\n) ` <br>
+
+`Resources: ` <br>
+` * Google Deep Learning Platform StackOverflow: https://stackoverflow.com/questions/tagged/google-dl-platform ` <br>
+` * Google Cloud Documentation: https://cloud.google.com/deep-learning-vm ` <br>
+` * Google Group: https://groups.google.com/forum/#!forum/google-dl-platform ` <br>
+
+`To reinstall Nvidia driver (if needed) run: ` <br>
+`sudo /opt/deeplearning/install-driver.sh ` <br>
+`Linux notebook 4.19.0-13-cloud-amd64 #1 SMP Debian 4.19.160-2 (2020-11-28) x86_64 ` <br>
+
+`The programs included with the Debian GNU/Linux system are free software; ` <br>
+`the exact distribution terms for each program are described in the 
+`individual files in /usr/share/doc/*/copyright. ` <br>
+
+`Debian GNU/Linux comes with ABSOLUTELY NO WARRANTY, to the extent  permitted by applicable law. ` <br>
+`scohen@notebook:~$ ` <br><br>
+
 If you get any errors, stop and debug. 
 
 - Open your favorite browser and go to [http://localhost:7474](http://localhost:7474)
