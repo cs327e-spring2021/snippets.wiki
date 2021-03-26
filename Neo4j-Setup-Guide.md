@@ -4,18 +4,18 @@ Follow this guide to set up your Neo4j environment for this class.
 
 1. Start up your Jupyter notebook instance and open a terminal window. Run the following commands in the terminal:
 
-2. Install OpenJDK:
+2. Install OpenJDK: <br>
 `echo 'deb http://ftp.debian.org/debian stretch-backports main' | sudo tee /etc/apt/sources.list.d/stretch-backports.list` <br>
 `sudo apt update` <br>
 `sudo apt install openjdk-11-jdk` <br>
 `java -version`
 
 Expected output: <br>
-`openjdk version "11.0.6" 2020-01-14` <br>
-`OpenJDK Runtime Environment (build 11.0.6+10-post-Debian-1bpo91)` <br>
-`OpenJDK 64-Bit Server VM (build 11.0.6+10-post-Debian-1bpo91, mixed mode, sharing)` <br>
+`openjdk version "11.0.9.1" 2020-11-04` <br>
+`OpenJDK Runtime Environment (build 11.0.9.1+1-post-Debian-1deb10u2)` <br>
+`OpenJDK 64-Bit Server VM (build 11.0.9.1+1-post-Debian-1deb10u2, mixed mode, sharing)` <br>
 
-3. Get Neo4j binaries:
+3. Get Neo4j binaries: <br>
 `gsutil cp gs://cs327e-open-access/neo4j-community-4.1.3-unix.tar.gz .`<br>
 `tar -xvf neo4j-community-4.1.3-unix.tar.gz`<br>
 
@@ -23,25 +23,39 @@ Expected output: <br>
 `/home/jupyter/neo4j-community-4.1.3/bin/neo4j console`<br>
 
 Expected output: <br>
-`Starting Neo4j.` <br>
-`WARNING: Max 4096 open files allowed, minimum of 40000 recommended. See the Neo4j manual. ` <br>
-`2020-10-13 01:35:16.929+0000 INFO  Starting... ` <br>
-`...`<br>
-`2020-10-13 01:35:25.300+0000 INFO  Started.` <br>
+`Starting Neo4j.`<br>
+`WARNING: Max 4096 open files allowed, minimum of 40000 recommended. See the Neo4j manual.`<br>
+`2021-03-26 15:07:21.740+0000 INFO  Starting...`<br>
+`2021-03-26 15:07:23.896+0000 INFO  ======== Neo4j 4.1.3 ========`<br>
+`2021-03-26 15:07:25.570+0000 INFO  Initializing system graph model for component 'security-users' with version -1 and status UNINITIALIZED`<br>
+`2021-03-26 15:07:25.577+0000 INFO  Setting up initial user from defaults: neo4j`<br>
+`2021-03-26 15:07:25.577+0000 INFO  Creating new user 'neo4j' (passwordChangeRequired=true, suspended=false)`<br>
+`2021-03-26 15:07:25.590+0000 INFO  Setting version for 'security-users' to 2`<br>
+`2021-03-26 15:07:25.595+0000 INFO  After initialization of system graph model component 'security-users' have version 2 and status CURRENT`<br>
+`2021-03-26 15:07:25.601+0000 INFO  Performing postInitialization step for component 'security-users' with version 2 and status CURRENT`<br>
+`2021-03-26 15:07:25.913+0000 INFO  Bolt enabled on localhost:7687.`<br>
+`2021-03-26 15:07:26.927+0000 INFO  Remote interface available at http://localhost:7474/`<br>
+`2021-03-26 15:07:26.928+0000 INFO  Started.`<br>
 
 **Before running steps 5 and 6, open up a new terminal in your notebook. Then, run the following commands in the new terminal without closing the first one off.**
 
-5. Set DB Password:
+5. Set DB Password: <br>
 `/home/jupyter/neo4j-community-4.1.3/bin/neo4j-admin set-initial-password neo4j` <br>
 
-
-6. Test Database Connection:
+6. Test Database Connection: <br>
 `/home/jupyter/neo4j-community-4.1.3/bin/cypher-shell -u neo4j -p neo4j` <br>
 
+When prompted to change your password, enter a new password. Make sure you remember it. <br> 
+
 Expected output:<br>
+`(base) jupyter@notebook:~$ /home/jupyter/neo4j-community-4.1.3/bin/cypher-shell -u neo4j -p neo4j`<br>
+`Password change required`<br>
+`new password: ******`<br>
 `Connected to Neo4j 4.1.0 at neo4j://localhost:7687 as user neo4j.`<br>
 `Type :help for a list of available commands or :exit to exit the shell.`<br>
 `Note that Cypher queries must end with a semicolon.`<br>
+`neo4j@neo4j> `<br>
+`neo4j@neo4j> :exit`<br>
 
 If your connection failed, troubleshoot and resolve before continuing. <br>
 
