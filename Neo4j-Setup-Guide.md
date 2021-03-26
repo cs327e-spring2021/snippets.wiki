@@ -113,4 +113,6 @@ If you get any errors, stop and debug.
 
 - Open your favorite browser and go to [http://localhost:7474](http://localhost:7474)
 
+![](https://github.com/cs327e-spring2021/snippets/blob/main/neo4browser.png)
+
 **Very important:** each time you restart your Jupyter notebook instance, you'll also need to start up Neo4j and set your SSH tunnel. 
