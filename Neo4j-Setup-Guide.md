@@ -43,7 +43,7 @@ Expected output: <br>
 `2021-03-26 15:07:26.927+0000 INFO  Remote interface available at http://localhost:7474/`<br>
 `2021-03-26 15:07:26.928+0000 INFO  Started.`<br>
 
-**Before running steps 6 and 7, open up a new terminal in your notebook. Then, run the following commands in the new terminal without closing the first one off.**
+**Before running steps 7 and 8, open up a new terminal in your notebook. Then, run the following commands in the new terminal without closing the first one off.**
 
 7. Set DB Password: <br>
 `neo4j-admin set-initial-password neo4j` <br>
