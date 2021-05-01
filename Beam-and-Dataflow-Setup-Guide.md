@@ -12,7 +12,7 @@ Follow this guide to set up your Apache Beam and Dataflow environments for this 
    Location type: Region<br>
    Location: us-central1 (Iowa)<br>
    Storage Class: Standard<br>
-   Create 3 folders in your bucket with these names: staging, temp, output<br>
+   Create 3 folders in your bucket with these names: `staging`, `temp`, `output`<br>
 
    Note: bucket names are unique on GCP, that's why you may need to add a unique suffix to your group name.
    The 3 folders will be used by the WordCount example to store the outputs from the job.
@@ -71,4 +71,7 @@ python -m apache_beam.examples.wordcount \
 ```
 Go to the Dataflow console, find the running job, and examine the job details.
 Open the GCS console, go to your bucket, open the 3 folders and view the contents of the files.
+
+Note: the output files will actually be placed in the root of your BUCKET instead of the output folder. 
+
 If the wordcount job completed without errors, your Dataflow setup is complete.
