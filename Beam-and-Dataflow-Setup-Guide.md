@@ -46,7 +46,7 @@ Available kernels:
   python3        /home/jupyter/venv/share/jupyter/kernels/python3
 ```
 
-Note: To run a beam pipeline from a python notebook, choose the beam_kernel kernel from the Kernel menu.
+Note: To run a beam pipeline from a python notebook, choose the `Python Beam` kernel from the Kernel menu.
 
 7. Test your Apache Beam setup by running the Wordcount example using the Direct Runner:
 ```
