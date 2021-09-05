@@ -69,7 +69,7 @@ _After you set a new password, make sure you change the content following "-p" t
 
 _The following section is **optional**. If you want to be able to visually explore your Neo4j database using a GUI, follow the next few steps. They will need to be run on your laptop or desktop computer. Note: these steps have been tested on OSX, but not Windows. Warning: If you are a Windows user, you may run into some issues._ 
 
-8. Set up SSH tunnel for accessing Neo4j Browser:
+9. Set up SSH tunnel for accessing Neo4j Browser:
 - Install the Cloud SDK for your OS. Use the interactive installer from [here](https://cloud.google.com/sdk/docs/downloads-interactive).<br>
 - Open a terminal (OSX) or command-line window (Windows) and run `gcloud init`. Go through the prompts by entering your project_id and authenticating with your gmail account. <br>
 - Set these 3 environment variables:<br>
